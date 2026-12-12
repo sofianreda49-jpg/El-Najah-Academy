@@ -17,8 +17,9 @@ export default {
   'auth.register.title': 'Create a new account', 'auth.register.subtitle': 'Sign up with Google, then choose your account type.',
   'auth.hint.register': "If you already have an account, you'll be signed in directly.",
   'auth.google.unavailable': "Google sign-up isn't available right now. Please contact the academy.",
-  'auth.brand.desc': 'An integrated learning platform for primary and preparatory students.',
+  'auth.brand.desc': 'An integrated learning platform for primary, preparatory and secondary students.',
   'auth.brand.p1': 'Structured video lessons and explanations', 'auth.brand.p2': 'Exams with instant grading', 'auth.brand.p3': 'Continuous follow-up for parents',
+  'auth.brand.title': 'Your journey to excellence starts here', 'auth.brand.stage1': 'Primary', 'auth.brand.stage2': 'Preparatory', 'auth.brand.stage3': 'Secondary',
 
   'reg.title': 'Complete registration', 'reg.google': 'Your Google account:', 'reg.accountType': 'Account type',
   'reg.student': 'Student', 'reg.student.desc': 'Study lessons and take exams',

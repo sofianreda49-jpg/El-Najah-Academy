@@ -17,8 +17,9 @@ export default {
   'auth.register.title': 'إنشاء حساب جديد', 'auth.register.subtitle': 'سجّل بحساب جوجل، وبعدها اختار نوع حسابك.',
   'auth.hint.register': 'لو عندك حساب بالفعل، هتتسجّل دخولك مباشرة.',
   'auth.google.unavailable': 'التسجيل بجوجل غير متاح حالياً. تواصل مع إدارة الأكاديمية.',
-  'auth.brand.desc': 'منصة تعليمية متكاملة لطلاب المرحلتين الابتدائية والإعدادية.',
+  'auth.brand.desc': 'منصة تعليمية متكاملة لطلاب المراحل الابتدائية والإعدادية والثانوية.',
   'auth.brand.p1': 'دروس منظمة بالفيديو والشرح', 'auth.brand.p2': 'اختبارات وتصحيح فوري', 'auth.brand.p3': 'متابعة مستمرة لأولياء الأمور',
+  'auth.brand.title': 'رحلتك نحو التفوّق تبدأ من هنا', 'auth.brand.stage1': 'الابتدائية', 'auth.brand.stage2': 'الإعدادية', 'auth.brand.stage3': 'الثانوية',
 
   'reg.title': 'إكمال التسجيل', 'reg.google': 'حسابك على جوجل:', 'reg.accountType': 'نوع الحساب',
   'reg.student': 'طالب', 'reg.student.desc': 'أذاكر دروسي وأحل الاختبارات',

@@ -1,0 +1,114 @@
+/* =====================================================================
+   auth-desktop.css — تصميم صفحة الدخول على الديسكتوب (≥ 901px)
+   - النطاق: .auth-page (صفحة Login.jsx بس). نفس ألوان المشروع (كحلي + ذهبي + كريمي).
+   - الموبايل والتابلت (≤ 900px) وكل الصفحات التانية: ما بيتأثروش.
+   ===================================================================== */
+
+/* عناصر التصميم الجديدة (العنوان وشارات المراحل): مخفية خارج الديسكتوب */
+.auth-page .auth-headline,
+.auth-page .auth-stages { display: none; }
+
+@media (min-width: 901px) {
+  /* ---------- لوحة العلامة (الكريمي) ---------- */
+  .auth-page .auth-brand {
+    position: relative; isolation: isolate; overflow: hidden;
+    align-items: flex-start; justify-content: center; text-align: start; gap: 0;
+    padding: clamp(36px, 6vh, 64px) clamp(36px, 5vw, 88px) clamp(60px, 9vh, 84px);
+    background:
+      radial-gradient(rgba(11, 37, 69, .055) 1px, transparent 1.4px) 0 0 / 22px 22px,
+      radial-gradient(560px 560px at 100% 0%, rgba(184, 137, 61, .17), rgba(184, 137, 61, 0) 70%),
+      radial-gradient(120% 90% at 30% 15%, #fbf9f5 0%, #f4f1ea 55%, #ebe5d6 100%);
+  }
+  /* حلقات ذهبية زخرفية في الركن السفلي */
+  .auth-page .auth-brand::before {
+    content: ''; position: absolute; z-index: -1; pointer-events: none;
+    width: 640px; height: 640px; border-radius: 50%;
+    inset-inline-end: -240px; inset-block-end: -260px;
+    background: repeating-radial-gradient(circle, transparent 0 48px, rgba(184, 137, 61, .15) 48px 49px);
+  }
+  .auth-page .auth-brand::after {
+    content: '© El Najah Academy'; position: absolute; pointer-events: none;
+    inset-block-end: 22px; inset-inline-start: clamp(36px, 5vw, 88px);
+    font-size: 13px; letter-spacing: .02em; color: #7d8ca1;
+  }
+
+  .auth-page .auth-brand img { width: clamp(150px, 25vh, 230px); margin: 0; filter: none; }
+  .auth-page .gold-divider { width: 56px; margin: clamp(14px, 2.6vh, 26px) 0 clamp(16px, 3vh, 28px); }
+
+  .auth-page .auth-headline {
+    display: block; margin: 0; max-width: 15em;
+    font-size: clamp(28px, 2.7vw, 42px); line-height: 1.32; font-weight: 800; letter-spacing: -.01em;
+    color: #0b2545;
+  }
+  .auth-page .auth-brand p {
+    margin: 14px 0 0; max-width: 36em;
+    font-size: clamp(15px, 1.2vw, 18px); line-height: 1.9; color: #4a5c73;
+  }
+
+  /* شارات المراحل الدراسية */
+  .auth-page .auth-stages { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+  .auth-page .auth-stages span {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 8px 16px; border-radius: 999px;
+    background: rgba(255, 255, 255, .72); border: 1px solid rgba(184, 137, 61, .45);
+    color: #0b2545; font-size: 14px; font-weight: 700;
+  }
+  .auth-page .auth-stages span::before {
+    content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--gold);
+  }
+
+  /* المميزات كـ كروت */
+  .auth-page .brand-points {
+    display: grid; gap: 12px; width: 100%; max-width: 480px; margin: clamp(22px, 4vh, 36px) 0 0;
+  }
+  .auth-page .brand-points li {
+    gap: 14px; padding: 13px 18px; border-radius: 16px;
+    background: rgba(255, 255, 255, .74); border: 1px solid rgba(11, 37, 69, .07);
+    box-shadow: 0 6px 18px rgba(15, 31, 58, .05);
+    color: #1d3350; font-size: 15.5px; font-weight: 600;
+  }
+  .auth-page .brand-points svg {
+    box-sizing: border-box; width: 34px; height: 34px; padding: 9px; border-radius: 50%;
+    background: rgba(184, 137, 61, .15); color: var(--gold-ink);
+  }
+
+  /* ---------- لوحة الفورم ---------- */
+  .auth-page .auth-panel {
+    padding: clamp(28px, 4vw, 64px);
+    background:
+      radial-gradient(640px 420px at 85% 0%, rgba(184, 137, 61, .10), rgba(184, 137, 61, 0) 70%),
+      var(--bg);
+  }
+  .auth-page .auth-card {
+    max-width: 468px; padding: 40px 40px 36px; border-radius: 24px;
+    box-shadow: 0 28px 64px rgba(15, 31, 58, .12), 0 2px 8px rgba(15, 31, 58, .05), inset 0 3px 0 var(--gold);
+  }
+  :root[data-theme='dark'] .auth-page .auth-card {
+    box-shadow: 0 28px 64px rgba(0, 0, 0, .5), 0 2px 8px rgba(0, 0, 0, .3), inset 0 3px 0 var(--gold);
+  }
+  .auth-page .auth-card h2 { font-size: 28px; letter-spacing: -.01em; }
+  .auth-page .auth-tabs { padding: 5px; margin-bottom: 22px; }
+  .auth-page .auth-tab { padding: 11px 8px; }
+  .auth-page .auth-card .input { min-height: 48px; border-radius: 12px; }
+  .auth-page .auth-card .btn-block { min-height: 50px; border-radius: 12px; font-size: 16px; }
+}
+
+/* شاشات قصيرة (لابتوب): ضغط المسافات عشان الصفحة تتسع بدون scroll */
+@media (min-width: 901px) and (max-height: 900px) {
+  .auth-page .auth-brand { padding-top: clamp(24px, 4vh, 40px); padding-bottom: 56px; }
+  .auth-page .auth-brand img { width: clamp(104px, 17vh, 150px); }
+  .auth-page .gold-divider { margin: 12px 0 14px; }
+  .auth-page .auth-headline { font-size: clamp(26px, 2.4vw, 36px); }
+  .auth-page .auth-brand p { margin-top: 10px; line-height: 1.75; }
+  .auth-page .auth-stages { margin-top: 16px; }
+  .auth-page .brand-points { gap: 9px; margin-top: 18px; }
+  .auth-page .brand-points li { padding: 9px 16px; }
+  .auth-page .auth-brand::after { inset-block-end: 16px; }
+  .auth-page .auth-card { padding: 32px 36px 30px; }
+}
+@media (min-width: 901px) and (max-height: 700px) {
+  .auth-page .auth-brand img { width: clamp(90px, 15vh, 110px); }
+  .auth-page .brand-points li { padding: 7px 14px; font-size: 14.5px; }
+  .auth-page .brand-points svg { width: 30px; height: 30px; padding: 7px; }
+  .auth-page .auth-stages span { padding: 6px 14px; }
+}

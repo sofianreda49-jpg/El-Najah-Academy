@@ -76,7 +76,13 @@ export default function Login() {
         <img src={fullDark} alt="El Najah Academy" />
         <img className="auth-logo-alt" src={fullLight} alt="" aria-hidden="true" hidden />
         <div className="gold-divider" />
+        <h1 className="auth-headline">{t('auth.brand.title')}</h1>
         <p>{t('auth.brand.desc')}</p>
+        <div className="auth-stages">
+          <span>{t('auth.brand.stage1')}</span>
+          <span>{t('auth.brand.stage2')}</span>
+          <span>{t('auth.brand.stage3')}</span>
+        </div>
         <ul className="brand-points">
           <li><Icon name="check" size={16} /> {t('auth.brand.p1')}</li>
           <li><Icon name="check" size={16} /> {t('auth.brand.p2')}</li>

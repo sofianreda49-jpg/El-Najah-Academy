@@ -22,6 +22,7 @@ import './styles/design.css'
 import './styles/responsive.css' // تحسينات الموبايل والتابلت
 import './styles/mobile-app.css' // واجهة الموبايل (شكل تطبيق)
 import './styles/auth-mobile.css' // صفحة الدخول/التسجيل على الموبايل فقط — لازم يتحمّل آخر ملف
+import './styles/auth-desktop.css' // صفحة الدخول على الديسكتوب فقط (≥901px) — لازم يتحمّل آخر ملف
 import './utils/mobileTables.js' // تسميات خلايا الجداول لعرضها ككروت على الموبايل
 
 initTheme()
