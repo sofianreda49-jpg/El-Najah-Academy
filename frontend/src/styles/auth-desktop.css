@@ -1,7 +1,7 @@
 /* =====================================================================
    auth-desktop.css — تصميم صفحة الدخول على الديسكتوب (≥ 901px)
    - النطاق: .auth-page (صفحة Login.jsx بس). نفس ألوان المشروع (كحلي + ذهبي + كريمي).
-   - لوحة العلامة بتتبع الثيم: أبيض في الوضع الفاتح (لوجو غامق)، وكحلي فخم في الوضع الداكن (لوجو فاتح).
+   - لوحة العلامة بتتبع الثيم: أبيض في الوضع الفاتح (لوجو غامق)، وفي الوضع الداكن الصفحة كلها كحلي واحد ثابت (لوجو فاتح).
    - الموبايل والتابلت (≤ 900px) وكل الصفحات التانية: ما بيتأثروش.
    ===================================================================== */
 
@@ -34,11 +34,7 @@
   }
   /* ---------- ألوان لوحة العلامة (داكن: كحلي فخم) ---------- */
   :root[data-theme='dark'] .auth-page .auth-brand {
-    --ab-bg:
-      radial-gradient(rgba(255, 255, 255, .06) 1px, transparent 1.4px) 0 0 / 24px 24px,
-      radial-gradient(760px 560px at 50% 30%, rgba(27, 69, 133, .55), rgba(27, 69, 133, 0) 70%),
-      radial-gradient(620px 480px at 0% 110%, rgba(184, 137, 61, .20), rgba(184, 137, 61, 0) 70%),
-      linear-gradient(160deg, #0d2a50 0%, #0b2545 45%, #071730 100%);
+    --ab-bg: var(--navy-900); /* كحلي واحد ثابت (لون المشروع الأساسي) */
     --ab-ring: rgba(201, 161, 90, .20);
     --ab-head: #ffffff;
     --ab-text: rgba(246, 235, 211, .82);
@@ -52,9 +48,14 @@
     --ab-ico: #c9a15a;
     --ab-foot: rgba(246, 235, 211, .66);
     --ab-dot: #c9a15a;
-    --ab-logo-shadow: drop-shadow(0 14px 34px rgba(0, 0, 0, .38));
+    --ab-logo-shadow: none;
     box-shadow: none;
   }
+
+  /* الوضع الداكن: الصفحة كلها (لوحة العلامة + لوحة الفورم) كحلي واحد ثابت، من غير تدرّج ولا نقش ولا حلقات */
+  :root[data-theme='dark'] .auth-page,
+  :root[data-theme='dark'] .auth-page .auth-panel { background: var(--navy-900); }
+  :root[data-theme='dark'] .auth-page .auth-brand::before { display: none; }
 
   /* ---------- لوحة العلامة (التخطيط) ---------- */
   .auth-page .auth-brand {
@@ -164,4 +165,12 @@
   .auth-page .brand-points li { font-size: 14px; }
   .auth-page .brand-points svg { width: 26px; height: 26px; padding: 6px; }
   .auth-page .auth-stages span { padding: 5px 13px; font-size: 13px; }
+}
+
+/* لما زر "تثبيت التطبيق" يكون ظاهر على لابتوب قصير: ضغط بسيط في الكارت عشان الصفحة تتسع بدون scroll */
+@media (min-width: 901px) and (max-height: 760px) {
+  .auth-page .auth-panel:has(.install-wrap) { padding-block: 12px; }
+  .auth-page .auth-card:has(.install-wrap) { padding: 24px 34px 22px; }
+  .auth-page .auth-card .install-wrap { margin-top: 12px; }
+  .auth-page .auth-card .install-btn { min-height: 42px; padding-block: 8px; }
 }

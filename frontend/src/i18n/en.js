@@ -300,6 +300,8 @@ export default {
   "جاري الحفظ...": "Saving...",
   "تعذر تحميل تسجيل الدخول بجوجل. تأكد من الاتصال بالإنترنت.": "Couldn't load Google sign-in. Check your internet connection.",
   "تثبيت التطبيق": "Install app",
+  "تثبيت التطبيق على جهازك": "Install the app on your device",
+  "في سفاري: اضغط زر المشاركة ثم «إضافة إلى الشاشة الرئيسية».": "In Safari: tap the Share button, then “Add to Home Screen”.",
   "العربية": "العربية",
   "إغلاق": "Close",
   "عرض": "View",

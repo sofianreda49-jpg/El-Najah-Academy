@@ -5,6 +5,7 @@ import { api } from '../api/client.js'
 import { useAuth } from '../auth/AuthContext.jsx'
 import GoogleButton from '../components/GoogleButton.jsx'
 import Icon from '../components/Icon.jsx'
+import InstallButton from '../components/InstallButton.jsx'
 import LanguageSwitch from '../components/LanguageSwitch.jsx'
 import { useApi } from '../hooks/useApi.js'
 import { useI18n } from '../i18n/index.jsx'
@@ -173,6 +174,8 @@ export default function Login() {
               </form>
             </>
           )}
+
+          <InstallButton variant="card" />
         </div>
       </section>
     </div>

@@ -1,0 +1,20 @@
+/* زر تثبيت التطبيق (صفحة الدخول + قايمة المستخدم). بيظهر بس لما التثبيت متاح. */
+.install-wrap { margin-top: 18px; }
+.install-btn {
+  display: flex; align-items: center; justify-content: center; gap: 10px;
+  width: 100%; min-height: 46px; padding: 10px 16px;
+  border: 1.5px solid var(--gold); border-radius: 12px;
+  background: transparent; color: var(--gold-ink);
+  font: inherit; font-size: 15px; font-weight: 700; cursor: pointer;
+  transition: background-color .15s ease, transform .12s ease;
+}
+.install-btn:hover { background: var(--gold-soft); }
+.install-btn:active { transform: scale(.98); }
+.install-btn:focus-visible { outline: 3px solid rgba(184, 137, 61, .35); outline-offset: 2px; }
+:root[data-theme='dark'] .install-btn { border-color: var(--accent); color: var(--accent); }
+:root[data-theme='dark'] .install-btn:hover { background: rgba(201, 161, 90, .12); }
+.install-hint {
+  margin: 10px 0 0; padding: 10px 12px; border-radius: 12px;
+  background: var(--surface-2); color: var(--muted); font-size: 13px; line-height: 1.7; text-align: start;
+}
+.menu-panel .install-hint { margin: 4px 10px 8px; }

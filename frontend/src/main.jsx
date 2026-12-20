@@ -1,3 +1,4 @@
+import './pwa/installPrompt.js' // بيمسك حدث تثبيت التطبيق من أول تحميل
 import React from 'react'
 import { createRoot } from 'react-dom/client'
 import { BrowserRouter } from 'react-router-dom'
@@ -19,6 +20,7 @@ import './styles/parent.css'
 import './styles/teacher.css'
 import './styles/app2.css'
 import './styles/design.css'
+import './styles/install.css' // زر تثبيت التطبيق
 import './styles/responsive.css' // تحسينات الموبايل والتابلت
 import './styles/mobile-app.css' // واجهة الموبايل (شكل تطبيق)
 import './styles/auth-mobile.css' // صفحة الدخول/التسجيل على الموبايل فقط — لازم يتحمّل آخر ملف

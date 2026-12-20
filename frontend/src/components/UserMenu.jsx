@@ -5,6 +5,7 @@ import { useAuth } from '../auth/AuthContext.jsx'
 import { ENGLISH_ENABLED, useI18n } from '../i18n/index.jsx'
 import { currentTheme, toggleTheme } from '../theme.js'
 import Icon from './Icon.jsx'
+import InstallButton from './InstallButton.jsx'
 import LanguageSwitch from './LanguageSwitch.jsx'
 
 export default function UserMenu() {
@@ -59,6 +60,7 @@ export default function UserMenu() {
               <Icon name="globe" size={18} /> <LanguageSwitch />
             </div>
           )}
+          <InstallButton variant="menu" />
           <div className="menu-sep" />
           <button className="menu-item danger" role="menuitem" type="button" onClick={logout}>
             <Icon name="logout" size={18} /> {t('common.logout')}
